@@ -1,4 +1,30 @@
+# Dependencies
 node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables
 .env
-dist/
+.env.local
+.env.*.local
+server/.env
+client/.env
+!.env.example
+!server/.env.example
+!client/.env.example
+
+# Build & test artifacts
+client/dist/
 coverage/
+server/coverage/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
