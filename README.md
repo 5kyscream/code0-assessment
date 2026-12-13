@@ -188,7 +188,7 @@ npm test
 
 > *Note: The backend runs on Render's free tier and spins down after 15 minutes of inactivity. The first request after idle may take ~30–50 seconds while the server wakes up.*
 
-### Dashboard & Pipeline Analytics
+### Dashboard
 ![JobTrail Dashboard](docs/screenshots/dashboard.png)
 
 ### Add / Edit Application Modal
@@ -197,8 +197,11 @@ npm test
 ### Automated Integration Test Suite (`npm test`)
 ![Automated Tests](docs/screenshots/tests.png)
 
-### Code0 VS Code Workflow
-![Code0 Review in VS Code](docs/screenshots/code0.png)
+### Code0 Security Reviewer Audit in VS Code (Part 1 — Controller Review)
+![Code0 Security Review Part 1](docs/screenshots/code0-security-1.jpg)
+
+### Code0 Security Reviewer Audit in VS Code (Part 2 — Auth Middleware & Action Items)
+![Code0 Security Review Part 2](docs/screenshots/code0-security-2.jpg)
 
 ---
 
