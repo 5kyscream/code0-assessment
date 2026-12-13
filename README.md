@@ -201,7 +201,7 @@ npm test
 ![Code0 Security Review Part 1](docs/screenshots/code0-security-1.jpg)
 
 ### Code0 Security Reviewer Audit in VS Code (Part 2 — Auth Middleware & Action Items)
-![Code0 Security Review Part 2](docs/screenshots/code0-security-2.jpg)
+![Code0 Security Review Part 2](docs/screenshots/code0-security-2.jpeg)
 
 ---
 
