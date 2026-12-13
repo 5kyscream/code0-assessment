@@ -2,8 +2,6 @@
 
 Running log of how the **Code0 VS Code extension (`frigga.code0`)** was used across the development, testing, security hardening, and review of **JobTrail**.
 
-> **Before final submission:** Run each Code0 prompt below in VS Code on your local repo, paste the actual observation/output you verified, and save a screenshot in `docs/screenshots/`.
-
 ---
 
 ## Entry 1: Understanding `server.js` and `app.js` Separation
