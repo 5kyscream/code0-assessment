@@ -50,7 +50,7 @@ export function extractApiError(error, fallback = 'Something went wrong. Please 
   }
   if (error?.code === 'ERR_NETWORK') {
     return {
-      message: 'Cannot reach the server. Confirm the backend is running on port 5000.',
+      message: 'Cannot reach the server right now. If the backend is waking up, please wait a few seconds and try again.',
       fieldErrors: {},
     };
   }

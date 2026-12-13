@@ -180,18 +180,25 @@ npm test
 
 ---
 
-## 6. Screenshots & Demonstration
+## 6. Live Deployment, Screenshots & Demonstration
 
-> **Demo Video:** `[Add 1–2 minute Loom / Google Drive / YouTube unlisted walkthrough link here]`
+* **Live Application (Vercel):** https://code0-assessment.vercel.app
+* **Backend API Health Check (Render):** https://code0-assessment.onrender.com/api/health
 
-| View | Preview |
-| :--- | :--- |
-| **Dashboard & Pipeline Stats** | `![Dashboard](docs/screenshots/dashboard.png)` |
-| **Add / Edit Application Modal** | `![Modal](docs/screenshots/modal.png)` |
-| **Automated Test Suite (`npm test`)** | `![Tests](docs/screenshots/tests.png)` |
-| **Code0 VS Code Workflow** | `![Code0](docs/screenshots/code0.png)` |
 
-*(Replace placeholders above with screenshots captured locally under `docs/screenshots/` before final push.)*
+> *Note: The backend runs on Render's free tier and spins down after 15 minutes of inactivity. The first request after idle may take ~30–50 seconds while the server wakes up.*
+
+### Dashboard & Pipeline Analytics
+![JobTrail Dashboard](docs/screenshots/dashboard.png)
+
+### Add / Edit Application Modal
+![Add Application Modal](docs/screenshots/modal.png)
+
+### Automated Integration Test Suite (`npm test`)
+![Automated Tests](docs/screenshots/tests.png)
+
+### Code0 VS Code Workflow
+![Code0 Review in VS Code](docs/screenshots/code0.png)
 
 ---
 
@@ -205,6 +212,7 @@ npm test
 * **Token Storage:** JWT is currently stored in `localStorage` for simplicity; a production deployment should migrate to `HttpOnly`, `SameSite=Strict` cookies with short-lived access tokens and refresh token rotation.
 * **Pagination:** `GET /api/applications` currently returns all matching records for a user. Cursor- or page-based pagination should be added once a user tracks hundreds of applications.
 * **Out-of-Scope Features:** Email follow-up reminders, resume/cover-letter file uploads, drag-and-drop Kanban view, and OAuth social login are intentionally deferred to keep the core workflow focused and reliable.
+* **Free-Tier Cold Starts:** The Express API is hosted on Render's free tier, which spins down after 15 minutes of inactivity and can add a 30–50 second delay on the first request after idle.
 
 ---
 
